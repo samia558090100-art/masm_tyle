@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* ফন্ট ইমপোর্ট (গুগল ফন্টস) */
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #000000; /* কালো ব্যাকগ্রাউন্ড */
+            color: #ffffff;
+            font-family: 'Roboto', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* উপরের টাইটেল সেকশন */
+        .main-header {
+            text-align: center;
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+        }
+
+        .title {
+            font-size: 28px;
+            font-weight: 900;
+            text-transform: uppercase;
+        }
+
+        .text-red {
+            color: #ff0000;
+        }
+
+        .text-white {
+            color: #ffffff;
+        }
+
+        .subtitle {
+            font-size: 10px;
+            color: #666;
+            margin-top: 5px;
+            text-transform: uppercase;
+        }
+
+        /* কার্ড বা বক্স ডিজাইন */
+        .card-container {
+            width: 100%;
+            max-width: 400px; /* মোবাইলের মতো সাইজ */
+            border: 2px solid #ff0000; /* লাল বর্ডার */
+            border-radius: 30px; /* গোল কোণা */
+            padding: 30px 20px;
+            position: relative;
+            /* নিওন গ্লো ইফেক্ট */
+            box-shadow: 0 0 15px rgba(255, 0, 0, 0.5), inset 0 0 10px rgba(255, 0, 0, 0.1);
+        }
+
+        /* কার্ডের ভিতরের হেডার */
+        .card-header {
+            text-align: center;
+            color: #ff0000;
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            text-transform: uppercase;
+        }
+
+        /* ইনফো আইকন */
+        .icon {
+            background-color: #ff0000;
+            color: black;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            font-weight: bold;
+        }
+
+        /* দাগ (Divider) */
+        .divider {
+            height: 1px;
+            background-color: #333;
+            margin-bottom: 25px;
+            margin-top: 10px;
+        }
+
+        /* তথ্যের লিস্ট ডিজাইন */
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 18px;
+            font-size: 12px;
+            font-weight: 700; /* টেক্সট বোল্ড */
+        }
+
+        .label {
+            color: #ff0000; /* বাম পাশের লেখা লাল */
+            text-transform: uppercase;
+        }
+
+        .value {
+            color: #ffffff; /* ডান পাশের লেখা সাদা */
+            text-align: right;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="main-header">
+        <div class="title">
+            <span class="text-red">MASUM</span> <span class="text-white">STYLE</span>
+        </div>
+        <div class="subtitle">CLICK HERE TO PLAY MUSIC ** INFO ABOUT MASUM STYLE</div>
+    </div>
+
+    <div class="card-container">
+        
+        <div class="card-header">
+            <span class="icon">i</span> DETAILS ABOUT MASUM
+        </div>
+        <div class="divider"></div>
+
+        <div class="info-row">
+            <span class="label">NAME:</span>
+            <span class="value">MASUM TEAM</span>
+        </div>
+
+        <div class="info-row">
+            <span class="label">AGE:</span>
+            <span class="value">-17</span>
+        </div>
+
+        <div class="info-row">
+            <span class="label">CLASS:</span>
+            <span class="value">10</span>
+        </div>
+
+        <div class="info-row">
+            <span class="label">GROUP:</span>
+            <span class="value"> arts</span>
+        </div>
+
+        <div class="info-row">
+            <span cl
